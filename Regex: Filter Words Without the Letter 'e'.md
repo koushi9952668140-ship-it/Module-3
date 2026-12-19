@@ -29,5 +29,6 @@ print(l1)
 ~~~
 ## Output
 <img width="1036" height="416" alt="Screenshot 2026-12-19 131444" src="https://github.com/user-attachments/assets/0f524391-9503-4434-827c-af4bc6de37bc" />
+
 ## Result
 The program was executed successfully.
